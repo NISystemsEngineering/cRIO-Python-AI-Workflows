@@ -1,0 +1,11 @@
+[cRIO-9049]
+cRIO-9049 = "192.168.105.180"
+
+[My Computer]
+My Computer = "192.168.105.14"
+
+[NI-cRIO-9049-01DD3708]
+NI-cRIO-9049-01DD3708 = "crio-9049"
+
+[RT CompactRIO Target]
+RT CompactRIO Target = "0.0.0.0"
