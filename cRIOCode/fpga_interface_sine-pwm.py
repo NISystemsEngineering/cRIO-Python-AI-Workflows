@@ -24,9 +24,10 @@ Termination: When the stop command is received, the script writes a high signal
 to the FPGA's stop register to halt internal logic and closes the hardware session.
 """
 
+import os
 from nifpga import Session
 
-bitfilePath = "/home/admin/PythonFPGAControl/sine-pwm.lvbitx"
+bitfilePath = os.path.join(os.path.dirname(__file__), "sine-pwm.lvbitx")
 fpgaTarget = "RIO0"
 
 with Session(bitfilePath, fpgaTarget) as session:

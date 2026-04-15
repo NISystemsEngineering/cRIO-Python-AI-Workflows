@@ -15,9 +15,12 @@ This loop runs indefinitely until the loop is interrupted using Ctrl+c.
 Finally, the DAQmx task is stopped.
 """
 
+import os
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 import nidaqmx
 import termchart
-import os
 from nidaqmx.constants import AcquisitionType
 
 graph = termchart.Graph([])

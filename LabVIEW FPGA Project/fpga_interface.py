@@ -1,7 +1,9 @@
-from os import wait
+import os
 from nifpga import Session
 
-with Session("/home/admin/PythonFPGAControl/criosineshift_FPGATarget_NI9381AdvancedIO.lvbitx", "RIO0") as session:
+bitfilePath = os.path.join(os.path.dirname(__file__), "FPGA Bitfiles", "criosineshift_FPGATarget_NI9381AdvancedIO.lvbitx")
+
+with Session(bitfilePath, "RIO0") as session:
     offset = session.registers['Offset']
     stop = session.registers['stop']
     ai_fifo_full = session.registers['AI FIFO Full']

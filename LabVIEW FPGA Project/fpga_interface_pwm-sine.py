@@ -1,6 +1,9 @@
+import os
 from nifpga import Session
 
-with Session("/home/admin/PythonFPGAControl/sine-pwm.lvbitx", "RIO0") as session:
+bitfilePath = os.path.join(os.path.dirname(__file__), "..", "cRIOCode", "sine-pwm.lvbitx")
+
+with Session(bitfilePath, "RIO0") as session:
 
     scale = session.registers['scale']
     dutycycle = session.registers['dutycycle']

@@ -4,8 +4,8 @@ import sys
 import numpy as np
 import matplotlib.pyplot as plt
 import grpc
-import stubs.nidaqmx_pb2 as nidaqmx_types
-import stubs.nidaqmx_pb2_grpc as grpc_nidaqmx
+import gRPCClient.stubs.nidaqmx_pb2 as nidaqmx_types
+import gRPCClient.stubs.nidaqmx_pb2_grpc as grpc_nidaqmx
 
 SERVER_ADDRESS = "crio-9049"
 SERVER_PORT = "31763"
